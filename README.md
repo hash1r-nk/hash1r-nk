@@ -1,56 +1,75 @@
-<h1 align="center">Hi 👋, I'm Hashir Muhammed NK</h1>
-<h3 align="center">Cyber Security Enthusiast | Ethical Hacker | Penetration Tester </h3>
+# 👋 Hey, I'm Hashir Muhammed NK
+
+🛡️ **Cybersecurity Enthusiast | Offensive & Defensive Security**
 
 ---
 
 ## 🚀 About Me
-- 🎓 BA English Language & Literature  
-- 🎓 Advanced Diploma in Information Security (ADIS)  
-- 🔐 Passionate about Ethical Hacking & Cyber Defense  
-- 🧠 Always learning, building, and breaking (legally 😉)  
-- 🧪 Practicing in labs like TryHackMe & Hack The Box  
+
+I'm a cybersecurity enthusiast with a strong interest in both **offensive security (penetration testing)** and **defensive security (SOC operations)**.
+
+I enjoy building real-world security projects, analyzing attack patterns, and creating tools that simulate modern security operations environments.
 
 ---
 
-## 🛠️ Skills & Tools
+## 🧠 What I Do
 
-### 🔍 Recon & Scanning
-- Nmap  
-- Gobuster  
+* 🔴 Explore **Offensive Security**
 
-### 💥 Exploitation
-- Metasploit Framework  
-- Burp Suite  
+  * Web application testing
+  * Network scanning & exploitation
+  * Attack simulation (brute force, enumeration)
 
-### 📊 Monitoring & SIEM
-- Splunk  
-- Wazuh  
+* 🔵 Practice **Defensive Security**
 
-### 🖥️ Platforms
-- Kali Linux  
-- Linux Environment  
+  * Log analysis & threat detection
+  * SIEM integration (Splunk, Wazuh)
+  * Incident response & case management
 
+* ⚙️ Build **Security Tools & Projects**
+
+  * 🛡️ **YORU** – SOAR platform with real-time alert ingestion, correlation engine, and automated case creation
+
+---
+
+## 🛠️ Tools & Technologies
+
+**Security Tools**
+
+* Nmap • Burp Suite • Metasploit • Gobuster • Hydra
+* Nessus • Shodan • NetExec • Kerbrute
+* Hashcat • John the Ripper • Aircrack-ng
+
+**SIEM & Monitoring**
+
+* Splunk • Wazuh
+
+**DevOps**
+
+* Docker • Docker Compose • Linux (Kali)
+
+---
+
+## 📌 Current Focus
+
+* 🔍 Improving detection & correlation engines
+* ⚙️ Building automation in SOAR platforms
+* 🧠 Learning advanced attack techniques & defenses
+* 📊 Integrating SIEM → SOAR workflows (Splunk → YORU)
 
 ---
 
 ## 🌐 Connect With Me
-- 💼 LinkedIn: https://www.linkedin.com/in/hashir-muhammed-nk  
-- 📧 Email: hashirnk098@gmail.com   
+
+* 🔗 GitHub: https://github.com/hash1r-nk
+* 🔗 LinkedIn: https://www.linkedin.com/in/hashir-muhammed-nk
 
 ---
 
 ## ⚡ Fun Fact
-> "I don’t hack systems, I test their strength." 🔐
+
+> I like building systems that can detect attacks **before humans even notice them.**
 
 ---
 
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hash1r-nk&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hash1r-nk&theme=tokyonight" />
-</p>
-
----
-
-## 🧠 Quote
-> "Cybersecurity is much more than a matter of IT." – Stephane Nappo
+⭐ *Always learning. Always building. Always securing.*
